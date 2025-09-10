@@ -29,3 +29,20 @@ Thumbs.db
 build/
 dist/
 *.egg-info/
+
+# Ignore model weights
+*.pt
+*.h5
+
+# Ignore datasets / images / videos
+data/
+datasets/
+*.jpg
+*.png
+*.mp4
+
+data/
+*.pt
+*.mp4
+*.h5
+__pycache__/
